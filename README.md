@@ -63,7 +63,7 @@ Senior Software Engineer with **10+ years of experience** designing, architectin
 ### 🚀 Own Published Products ([kpappsstudio](https://play.google.com/store/apps/dev?id=5907210230029872850))
 
 - **Near Book: Buy & Sell Books** — Hyper-local neighborhood book marketplace · [Google Play](https://play.google.com/store/apps/details?id=com.app.nearbook&hl=en&gl=us) · [GitHub Repo](https://github.com/KevalPatel4894/NearBook)
-- **Daily Beauty Care** — Natural skincare, hair care & grooming guide · [Google Play](https://play.google.com/store/apps/details?id=com.kp.beautytips&hl=en&gl=us) · [GitHub Repo](https://github.com/KevalPatel4894/Daily-Beauty-Care)
+- **Daily Beauty Care** — Natural skincare, hair care & grooming guide · [Google Play](https://play.google.com/store/apps/details?id=com.kp.beautytips&hl=en&gl=us)
 - **Logo Maker - Design Creator** — Business logo & graphics creator · [Google Play](https://play.google.com/store/apps/details?id=com.kpappslab.businesslogomaker&hl=en&gl=us) · [GitHub Repo](https://github.com/KevalPatel4894/BusinessLogoMaker)
 - **Status Keeper - Story & Status** — Story & status media saver · [Google Play](https://play.google.com/store/apps/details?id=com.kpappslab.statuskeeper&hl=en&gl=us) · [GitHub Repo](https://github.com/KevalPatel4894/StatusSaver)
 - **Mehndi Designs 2026** · [Google Play](https://play.google.com/store/apps/details?id=com.kpappslab.mehndidesigns&hl=en&gl=us) · [GitHub](https://github.com/KevalPatel4894/Mehndi-Designs)
